@@ -27,9 +27,9 @@ config.color_schemes = {
 	["dark_tokyonight_moon"] = tokyonightmoon,
 }
 config.color_scheme = "dark_tokyonight_moon"
--- config.font = wezterm.font("Iosevka Nerd Font")
-config.font_size = 11.66
--- config.line_height = 1.1
+config.font = wezterm.font("Iosevka Nerd Font")
+config.font_size = 12
+config.line_height = 1.1
 config.cell_width = 1
 
 -- config.enable_tab_bar = false
